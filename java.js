@@ -34,4 +34,8 @@ document.getElementById('akanForm').addEventListener('submit', function(e) {
 
     const resultDiv = document.getElementById('result');
     resultDiv.innerHTML = `You were born on a <span>${days[dayIndex]}</span>.<br> Your Akan name is <strong>${akanName}</strong>!`;
-    
+
+    setTimeout(() => {
+        document.getElementById('akanForm').reset();
+    }, 5000);
+});
