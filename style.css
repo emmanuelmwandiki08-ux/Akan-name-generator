@@ -1,6 +1,6 @@
 body{
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: #f4f7f6;
+    background-color: crimson;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -9,7 +9,7 @@ body{
 }
 
 .container{
-    background: white;
+    background: yellow;
     padding: 2rem;
     border-radius: 12px;
     box-shadow: 0 10px 25px rgba(0,0,0,0.1);
@@ -32,7 +32,7 @@ input[type="date"], button {
 }
 
 button {
-    background-color: #2ecc71;
+    background-color: blue;
     color: white;
     font-weight: bold;
     cursor: pointer;
@@ -40,7 +40,7 @@ button {
 }
 
 button:hover {
-    background-color: blue;
+    background-color: violet;
 }
 
 .result-box {
