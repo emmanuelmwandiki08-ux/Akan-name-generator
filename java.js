@@ -13,3 +13,6 @@ document.getElementById('akanForm').addEventListener('submit', function(e) {
     const DD = birthDate.getDate();
     const MM = birthDate.getMonth() + 1; 
     const year = birthDate.getFullYear();
+
+    const CC = parseInt(year.toString().slice(0, 2));
+    const YY = parseInt(year.toString().slice(2, 4));
