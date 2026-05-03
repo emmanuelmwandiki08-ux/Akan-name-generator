@@ -8,3 +8,8 @@ document.getElementById('akanForm').addEventListener('submit', function(e) {
         alert("Please fill in all fields correctly.");
         return;
     }
+
+    const birthDate = new Date(dateInput);
+    const DD = birthDate.getDate();
+    const MM = birthDate.getMonth() + 1; 
+    const year = birthDate.getFullYear();
