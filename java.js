@@ -16,3 +16,8 @@ document.getElementById('akanForm').addEventListener('submit', function(e) {
 
     const CC = parseInt(year.toString().slice(0, 2));
     const YY = parseInt(year.toString().slice(2, 4));
+
+    if (DD <= 0 || DD > 31 || MM <= 0 || MM > 12) {
+        alert("Invalid Date or Month entered!");
+        return;
+    }
